@@ -1,0 +1,22 @@
+# Raw & trial data
+trialdataSemEval2027Task9/
+data/
+
+# Images & archives
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.zip
+*.tar.gz
+
+# Outputs & checkpoints
+checkpoints/
+outputs/
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
