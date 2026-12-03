@@ -8,6 +8,12 @@ caching results to outputs/visual_features.npz.
 
 from pathlib import Path
 import numpy as np
+
+try:
+    import pillow_avif  # noqa: F401
+except ImportError:
+    pass
+
 from PIL import Image, UnidentifiedImageError
 
 DEFAULT_CACHE_PATH = Path("outputs/visual_features.npz")
